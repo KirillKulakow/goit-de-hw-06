@@ -1,0 +1,2 @@
+kafka-python>=2.2.0
+pyspark==4.3.0
